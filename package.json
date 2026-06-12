@@ -1,0 +1,19 @@
+{
+  "name": "sarmiento-ai",
+  "version": "0.0.1",
+  "type": "module",
+  "packageManager": "pnpm@8.8.0",
+  "engines": { "node": ">=20" },
+  "bin": { "sarmiento-ai": "dist/index.js" },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "install:cli": "echo 'install:cli not yet implemented'",
+    "sync": "echo 'sync not yet implemented'",
+    "doctor": "echo 'doctor not yet implemented'"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "tsx": "^4"
+  }
+}
